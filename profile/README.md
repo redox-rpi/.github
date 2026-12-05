@@ -24,14 +24,16 @@ where we need help.
 
 A Raspberry Pi 3B+ or Zero 2 W boots Redox from an SD card or over the
 network. You get a console on the screen and over the serial port, USB
-keyboard and mouse, wired network, the correct time from the internet,
+keyboard, mouse and gamepads, wired network and Wi-Fi, the correct time from the internet,
 sound over HDMI, the pin header (GPIO, I2C, SPI), and an optional
-desktop. The SD card starts Redox directly and runs it from memory. A small C compiler runs on the Pi itself.
+desktop. The SD card starts Redox directly and keeps the system on the
+card, with a data partition that grows to the whole card. A small C
+compiler runs on the Pi itself.
 
 It is still experimental: fun to try and to work on, not for daily use.
 We release a new version every week.
 
-**Next:** Wi-Fi, choosing HDMI or the headphone jack for sound, the Pi 4
+**Next:** choosing a Wi-Fi network from a scan, choosing HDMI or the headphone jack for sound, the Pi 4
 and Pi 400, later the Pi 5.
 
 ### Try it
